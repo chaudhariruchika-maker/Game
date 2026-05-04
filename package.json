@@ -1,0 +1,21 @@
+{
+  "name": "bedroom-hazard-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync-model": "node -e \"require('fs').copyFileSync('model/udayproject2.glb','public/udayproject2.glb'); console.log('Copied model -> public/udayproject2.glb')\"",
+    "copy-ifc": "node -e \"require('fs').copyFileSync('model/udayproject2.ifc','public/udayproject2.ifc'); console.log('Copied IFC -> public/udayproject2.ifc (large file; may be slow in browser)')\""
+  },
+  "devDependencies": {
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "three": "^0.184.0",
+    "web-ifc": "^0.0.77",
+    "web-ifc-three": "^0.0.126"
+  }
+}

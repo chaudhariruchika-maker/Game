@@ -1,0 +1,18 @@
+First-floor bedroom approximate coordinates:
+
+centerX =
+centerY =
+centerZ =
+
+minX =
+maxX =
+minZ =
+maxZ =
+floorY =
+
+Notes:
+Walk into the first-floor bedroom using the browser.
+Read the camera coordinates from the debug panel.
+Fill in the bedroom boundary values manually.
+Use minX, maxX, minZ, maxZ to define the bedroom area.
+Use floorY as the floor height.

@@ -1,0 +1,2 @@
+# Python tools for IFC in this repo (open + convert)
+ifcopenshell>=0.8.0

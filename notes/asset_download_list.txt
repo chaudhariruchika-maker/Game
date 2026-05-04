@@ -1,0 +1,38 @@
+Recommended free asset search list:
+
+1. Sketchfab
+Search terms:
+- wire bundle glb free downloadable
+- cable coil glb free downloadable
+- power strip 3d model glb
+- caution tape 3d model glb
+- safety barrel 3d model glb
+- paint bucket 3d model glb
+- electrical box exposed wires 3d model
+- rebar rods 3d model
+- bedroom bed glb
+- bedside table glb
+- wardrobe glb
+
+2. Poly Haven
+Use for:
+- unfinished plaster wall texture
+- concrete floor texture
+- wood texture
+- metal texture
+- HDRI lighting
+
+3. Quaternius
+Use for:
+- lightweight game-ready props
+- low-poly tools
+- low-poly construction objects
+
+4. Kenney
+Use for:
+- UI icons
+- hazard icons
+- interaction symbols
+
+License rule:
+Use CC0, free, or Creative Commons downloadable assets only. Check each model license before use.
